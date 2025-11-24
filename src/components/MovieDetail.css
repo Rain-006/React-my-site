@@ -1,0 +1,15 @@
+div {
+  background-color: #1f1f1f; /* Тёмный блок */
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+p {
+  margin: 10px 0;
+  line-height: 1.5;
+}
+
+strong {
+  color: #ffcc00; /* Жёлтый для ключевых слов */
+}

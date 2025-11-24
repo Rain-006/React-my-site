@@ -1,4 +1,17 @@
+body {
+  margin: 0;
+  font-family: 'Arial', sans-serif;
+  background-color: #121212; /* Тёмный фон */
+  color: #ffffff; /* Светлый текст */
+}
+h1 {
+  color: #ffcc00; /* Жёлтый акцент для заголовков */
+  text-align: center;
+}
 .App {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 20px;
   text-align: center;
 }
 

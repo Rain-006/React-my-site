@@ -1,0 +1,16 @@
+.footer {
+  background-color: #000000; /* Чёрный фон для подвала */
+  padding: 10px;
+  text-align: center;
+  border-top: 2px solid #ffcc00; /* Жёлтая граница сверху */
+  margin-top: 20px; /* Отступ сверху */
+  position: fixed; /* Фиксируем внизу, если нужно (уберите, если не хотите фиксированный) */
+  bottom: 0;
+  width: 100%;
+}
+
+.footer__text {
+  margin: 0;
+  color: #ffffff; /* Белый текст */
+  font-size: 14px;
+}
